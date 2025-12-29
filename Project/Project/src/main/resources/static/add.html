@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Student</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="layout">
+    <div class="sidebar">
+        <h2>Student System</h2>
+        <a href="index.html">Dashboard</a>
+        <a href="view.html">View Student</a>
+    </div>
+
+    <div class="main">
+        <div class="header">
+            <h1>Add Student</h1>
+        </div>
+
+        <div class="panel">
+            <div class="form-group">
+                <label>Student Name</label>
+                <input id="name">
+            </div>
+
+            <div class="form-group">
+                <label>Course Name</label>
+                <input id="course">
+            </div>
+
+            <button class="btn-primary" onclick="addStudent()">Save</button>
+            <div id="status" class="status"></div>
+        </div>
+
+        <footer class="footer">
+            Developed by <strong>Achin Pranami</strong>
+        </footer>
+    </div>
+</div>
+
+<script src="js/add.js"></script>
+</body>
+</html>

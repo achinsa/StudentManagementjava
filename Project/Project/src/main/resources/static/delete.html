@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Delete Student</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="layout">
+    <div class="sidebar">
+        <h2>Student System</h2>
+        <a href="index.html">Dashboard</a>
+        <a href="view.html">View Student</a>
+    </div>
+
+    <div class="main">
+        <div class="header">
+            <h1>Delete Student</h1>
+        </div>
+
+        <div class="panel">
+            <div class="form-group">
+                <label>Student ID</label>
+                <input id="id">
+            </div>
+
+            <button class="btn-danger" onclick="deleteStudent()">Delete</button>
+            <div id="status" class="status"></div>
+        </div>
+
+        <footer class="footer">
+            Developed by <strong>Achin Pranami</strong>
+        </footer>
+    </div>
+</div>
+
+<script src="js/delete.js"></script>
+</body>
+</html>
